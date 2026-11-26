@@ -1,0 +1,151 @@
+{
+  "generated": "2026-11-26",
+  "n_apartment_sale_observations": 26,
+  "n_total_observations": 96,
+  "apartment_rate_medians": {
+    "Ayesha Tower": 34984.0,
+    "Elanza Creeks": 23896.0,
+    "Fountain View Residences": 44591.0,
+    "Fountain View Residences (A-4)": 47500.0,
+    "Lake Harbour 1 & 2": 42000.0,
+    "Terrace Apartments": 30000.0
+  },
+  "zone_medians": {
+    "downtown_core": 42000.0,
+    "mature_residential": 30000.0
+  },
+  "downtown_premium_ratio": 1.4,
+  "yield_montecarlo": {
+    "1bed": {
+      "p10": 0.043157079695346094,
+      "median": 0.05671747042858634,
+      "p90": 0.07072823985919136
+    },
+    "2bed": {
+      "p10": 0.029875426777912478,
+      "median": 0.03768950112976678,
+      "p90": 0.04652621478216784
+    }
+  },
+  "cluster_profile": {
+    "C0": {
+      "price_per_sqft_pkr": 44389.0,
+      "area_sqft": 1239.6,
+      "beds": 2.0,
+      "delivery_risk": 0.45,
+      "est_gross_yield": 0.036,
+      "downtown": 1.0
+    },
+    "C1": {
+      "price_per_sqft_pkr": 24062.0,
+      "area_sqft": 706.5,
+      "beds": 1.0,
+      "delivery_risk": 0.7,
+      "est_gross_yield": 0.057,
+      "downtown": 1.0
+    },
+    "C2": {
+      "price_per_sqft_pkr": 30000.0,
+      "area_sqft": 1564.0,
+      "beds": 2.5,
+      "delivery_risk": 0.15,
+      "est_gross_yield": 0.036,
+      "downtown": 0.0
+    }
+  },
+  "cluster_projects": {
+    "Ayesha Tower": {
+      "C0": 1,
+      "C1": 1,
+      "C2": 0
+    },
+    "Elanza Creeks": {
+      "C0": 0,
+      "C1": 4,
+      "C2": 0
+    },
+    "Fountain View Residences": {
+      "C0": 3,
+      "C1": 0,
+      "C2": 0
+    },
+    "Fountain View Residences (A-4)": {
+      "C0": 4,
+      "C1": 0,
+      "C2": 0
+    },
+    "Lake Harbour 1 & 2": {
+      "C0": 7,
+      "C1": 2,
+      "C2": 0
+    },
+    "Terrace Apartments": {
+      "C0": 0,
+      "C1": 0,
+      "C2": 4
+    }
+  },
+  "model_cv": {
+    "Ridge (alpha=1.0)": {
+      "r2_median_fold": -10.718951266701877,
+      "r2_mean": -1376.6490975104475,
+      "note": "grouped by project; negative mean driven by extrapolation folds",
+      "n": 26
+    },
+    "RandomForest": {
+      "r2_median_fold": -16.633719302381486,
+      "r2_mean": -1035.878005203189,
+      "note": "grouped by project; negative mean driven by extrapolation folds",
+      "n": 26
+    }
+  },
+  "rf_feature_importance": {
+    "log_area": 0.4667,
+    "delivery_risk": 0.4154,
+    "downtown": 0.0653,
+    "beds": 0.0526
+  },
+  "tier_classifier_accuracy": 0.6666666666666667,
+  "scenario_net_yield_range": [
+    0.010555036223416686,
+    0.023464010282776348
+  ],
+  "investment_scores": {
+    "Elanza Creeks": {
+      "median_rate": 23895.5,
+      "median_yield": 0.0567,
+      "delivery_risk": 0.7,
+      "score": 0.6071
+    },
+    "Ayesha Tower": {
+      "median_rate": 34984.0,
+      "median_yield": 0.0412,
+      "delivery_risk": 0.15,
+      "score": 0.509
+    },
+    "Terrace Apartments": {
+      "median_rate": 30000.0,
+      "median_yield": 0.0299,
+      "delivery_risk": 0.15,
+      "score": 0.4925
+    },
+    "Lake Harbour 1 & 2": {
+      "median_rate": 42000.0,
+      "median_yield": 0.0446,
+      "delivery_risk": 0.7,
+      "score": 0.4231
+    },
+    "Fountain View Residences": {
+      "median_rate": 44591.0,
+      "median_yield": 0.0342,
+      "delivery_risk": 0.25,
+      "score": 0.3113
+    },
+    "Fountain View Residences (A-4)": {
+      "median_rate": 47500.0,
+      "median_yield": 0.0328,
+      "delivery_risk": 0.45,
+      "score": 0.2032
+    }
+  }
+}
