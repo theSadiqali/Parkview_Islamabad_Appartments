@@ -286,11 +286,11 @@ A reproducible analysis pipeline lives in `notebooks/parkview_city_analysis.ipyn
 
 ### Key analytical findings
 
-1. **Downtown premium is measurable but bounded.** Downtown-core apartments (Fountain View, Ayesha Tower, Elanza Creeks, Lake Harbour) show a median PKR 42,000/sq ft versus PKR 30,000/sq ft for mature residential stock — a **1.40x median premium** (bootstrap 95% CI on Downtown median: PKR 37,168–44,490).
+1. **Downtown premium is measurable but bounded.** Downtown-core apartments (Fountain View, Ayesha Tower, Elanza Creeks, Lake Harbour) show a median PKR 42,000/sq ft versus PKR 30,000/sq ft for mature residential stock — a **1.40x median premium** (bootstrap 95% CI on the ratio: 1.24x–1.49x; Mann-Whitney p = 0.0498 — directional evidence at small n, not proof).
 
 2. **Product clusters emerge cleanly (K-Means, k=3).** Three natural tiers: a **value/off-plan cluster** (~PKR 24k/sq ft, high delivery risk, Elanza Creeks), a **core ready cluster** (~PKR 30k/sq ft, low risk, Terrace Apartments), and a **premium Downtown cluster** (~PKR 44k/sq ft, mixed delivery, Fountain View + Lake Harbour). Silhouette peaks support k=3.
 
-3. **Pricing is project-specific, not formulaic.** Grouped cross-validation (projects held out entirely) yields poor R² and median absolute percentage errors of ~19% (Ridge) and ~36% (RandomForest) on PKR/sqft — unit size, bedrooms, and delivery risk do **not** determine price. Rates are set per project/brand; comparisons must stay within-project.
+3. **Pricing is project-specific, not formulaic.** Grouped cross-validation (whole projects held out) yields poor R² and median absolute percentage errors of ~19% (Ridge) and ~36% (RandomForest) on PKR/sqft — unit size, bedrooms, and delivery risk do **not** determine price. Rates are set per project/brand; comparisons must stay within-project. Target-derived features and cluster labels are excluded from predictive models to prevent leakage.
 
 4. **Gross yield distributions (Monte Carlo, 50k draws each).**
    - 1-bed: P10 4.3% / median 5.7% / P90 7.1%
@@ -299,7 +299,7 @@ A reproducible analysis pipeline lives in `notebooks/parkview_city_analysis.ipyn
 
 5. **Net yield under stress stays thin.** A scenario engine (rent growth −10%/+5%, vacancy 5–10%, price ±10%, ~1.5%/yr opex) produces net yields of roughly **1.1%–2.3%** for a median 2-bed — consistent with Milkiyat's documented ~3.8–4.6% net for Downtown serviced product at lower entry prices.
 
-6. **Tier classification is feasible but imperfect.** RandomForest predicts the value/core/premium/luxury tier from observable features at ~67% cross-validated accuracy — enough for screening, not valuation.
+6. **Tier classification beats baseline but stays screening-grade.** RandomForest predicts the value/core/premium tier from observables at ~69% cross-validated accuracy versus a 44% majority-class baseline — useful for filtering, not valuation.
 
 7. **Composite investment ranking (ordinal).** Elanza Creeks scores highest on affordability+yield, Ayesha Tower and Terrace Apartments balance yield with delivery certainty, Lake Harbour offers liquidity with higher risk, and Fountain View Residences' developer pricing compresses its score despite prime location. Full table in `data/ml_findings.json` → `investment_scores`.
 
