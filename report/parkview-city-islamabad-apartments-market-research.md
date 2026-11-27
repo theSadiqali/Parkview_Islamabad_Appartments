@@ -36,7 +36,7 @@ Park View City is Islamabad's largest private mixed-use development — a ~15,00
 
 ### Sources
 
-Primary data comes from Milkiyat's November 2026 market snapshots and project pages (all linked in §12), supplemented by ParkView City's official payment-plan publications (named, not linked), Capital Development Authority scheme records (named, not linked), and national indicators from the State Bank of Pakistan, PACRA, and the World Bank (named, not linked).
+Primary data comes from Milkiyat's November 2026 market snapshots and project pages (all linked in §12), with the live apartment inventory tracked on Milkiyat's [apartments for sale in Park View City](https://milkiyat.com/cities/islamabad/societies/park-view-city-islamabad/buy/apartment) listings page, supplemented by ParkView City's official payment-plan publications (named, not linked), Capital Development Authority scheme records (named, not linked), and national indicators from the State Bank of Pakistan, PACRA, and the World Bank (named, not linked).
 
 ### Caveats — read before using any figure
 
@@ -348,6 +348,7 @@ All hyperlinks resolve to milkiyat.com. Government, developer, and macro sources
 **Milkiyat market data & guides**
 
 - [Properties in Park View City, Islamabad — society page](https://milkiyat.com/cities/islamabad/societies/park-view-city-islamabad)
+- [Apartments for Sale in Park View City — live listings](https://milkiyat.com/cities/islamabad/societies/park-view-city-islamabad/buy/apartment)
 - [Park View City Islamabad Guide 2026: Property & Investment — area guide](https://milkiyat.com/areas/islamabad/park-view-city-islamabad)
 - [Apartments for Sale in Park View City Islamabad — market snapshot & yields](https://milkiyat.com/articles/apartments-for-sale-in-park-view-city-islamabad)
 - [1 Bed Apartment Price in Park View City Islamabad](https://milkiyat.com/articles/1-bed-apartment-price-in-park-view-city-islamabad)
